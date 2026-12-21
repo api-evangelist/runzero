@@ -64,5 +64,145 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-runZero is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+runZero provides an Exposure Management platform that discovers, maps, and secures IT, OT, IoT, cloud, mobile, and remote assets without agents or credentials. The solution offers total attack surface visibility, full‑spectrum exposure detection, risk prioritization, compliance reporting, and AI‑assisted workflows, helping organizations proactively reduce blind spots and improve security posture.
+
+**Areas:** Exposure Management · Asset Fingerprinting · IT Security · OT Security · IoT Security · Compliance · Vulnerability Management
+
+## runZero on APIs.io
+
+Everything profiled for runZero is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/runzero/](https://apis.io/providers/runzero/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [runZero Account API](https://apis.io/apis/runzero/runzero-account-api/) — Requires Account key (starts with CT), or OAuth
+- [runZero Cisco SNTC API](https://apis.io/apis/runzero/runzero-cisco-sntc-api/) — Cisco Smart Net Total Care integration endpoints. Requires Organization key (starts with OT), Account key (starts with CT), or OAuth.
+- [runZero Export API](https://apis.io/apis/runzero/runzero-export-api/) — Requires Export token (starts with ET), Organization key (starts with OT), Account key (starts with CT), or OAuth
+- [runZero Import API](https://apis.io/apis/runzero/runzero-import-api/) — Requires Organization key (starts with OT), Account key (starts with CT), or OAuth
+- [runZero Organization API](https://apis.io/apis/runzero/runzero-organization-api/) — Requires Organization key (starts with OT), Account key (starts with CT), or OAuth
+- [runZero Public API](https://apis.io/apis/runzero/runzero-public-api/) — Unauthenticated
+- [runZero Service Now API](https://apis.io/apis/runzero/runzero-servicenow-api/) — ServiceNow integration endpoints. Requires Organization key (starts with OT), Account key (starts with CT), or OAuth.
+- [runZero Splunk API](https://apis.io/apis/runzero/runzero-splunk-api/) — Splunk-friendly export endpoints. Requires Export token (starts with ET), Organization key (starts with OT), Account key (starts with CT), or OAuth.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [runZero Agentic Access](https://apis.io/agentic-access/runzero/runzero-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Asset](https://apis.io/schemas/runzero/runzero-asset/)
+- [BaseCustomIntegration](https://apis.io/schemas/runzero/runzero-base-custom-integration/)
+- [Certificate](https://apis.io/schemas/runzero/runzero-certificate/)
+- [ScanOptions](https://apis.io/schemas/runzero/runzero-scan-options/)
+- [ScanTemplate](https://apis.io/schemas/runzero/runzero-scan-template/)
+- [Service](https://apis.io/schemas/runzero/runzero-service/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Runzero Context](https://apis.io/jsonld/runzero/runzero-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [runZero API Rules](https://apis.io/rules/runzero/runzero-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [runZero Authentication](https://apis.io/security/runzero/runzero-authentication/)
+- [runZero Domain Security](https://apis.io/security/runzero/runzero-domain-security/)
+- [runZero Trust Center](https://apis.io/security/runzero/runzero-trust-center/)
+- [runZero Vulnerability Disclosure](https://apis.io/security/runzero/runzero-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [runZero Scopes](https://apis.io/scopes/runzero/runzero-scopes/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.runzero.com)
+- [Documentation](https://help.runzero.com/)
+- [Getting started](https://console.runzero.com/team/sso/idp)
+- [Pricing](https://www.runzero.com/pricing/)
+- [Support](https://www.runzero.com/support/)
+- [Changelog](https://www.runzero.com/blog/releases/)
+- [Blog](https://www.runzero.com/blog/)
+- [Security](https://www.runzero.com/security/)
+- [Compliance](https://trust.runzero.com/)
+- [Privacy policy](https://www.runzero.com/legal/privacy/)
+- [GitHub](https://github.com/runZeroInc)
+
+## API Evangelist rating
+
+**Kin Score 56.9** — strong · rubric 0.30.0 · scored 2026-12-21
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.6 |
+| Contract quality | 62.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 40.4 |
+
+**Agent readiness 49.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 41.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/runzero/](https://apis.io/providers/runzero/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for runZero: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/runzero/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
